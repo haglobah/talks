@@ -1,0 +1,299 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap');
+
+/* what is it, what happened over time, relevance today */
+.three-q {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.three-q ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.three-q li {
+  font-size: 1.1rem;
+  line-height: 1.45;
+  margin-bottom: 0.3rem;
+}
+
+.example {
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+.map-table table {
+  font-size: 0.9rem;
+}
+
+.map-table td:first-child {
+  white-space: nowrap;
+  font-weight: 700;
+}
+
+/* handwritten annotations: pen box, line, highlighter note */
+.scribble {
+  position: relative;
+  display: inline-block;
+}
+
+.scribble-line {
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.scribble.top .scribble-line {
+  top: 0;
+}
+
+.scribble-line path {
+  fill: none;
+  stroke: #E0457B;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.scribble-note {
+  position: absolute;
+  left: calc(50% + var(--dx));
+  top: calc(100% + var(--dy));
+  transform: translateY(-50%) rotate(-3deg);
+  white-space: pre;
+  font-family: 'Caveat', cursive;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 1.3rem;
+  line-height: 1;
+  color: #E0457B;
+}
+
+.scribble.top .scribble-note {
+  top: var(--dy);
+}
+
+/* appear at once, without the usual v-click fade */
+.scribble-link {
+  transition: none !important;
+}
+
+/* the question the opening slide hands over to the rest of the talk:
+   bottom-left, below the annotation lines, its last line level with the
+   last note on the right */
+.coda {
+  position: absolute;
+  left: 3.5rem;
+  bottom: 8rem;
+}
+
+.coda h3 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.4rem;
+}
+
+.coda p {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.problem-list {
+  counter-reset: problem;
+  font-size: 1.6rem;
+  line-height: 1.4;
+  list-style: none;
+  padding-left: 0;
+}
+
+.problem-list li {
+  counter-increment: problem;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 2rem;
+  margin-bottom: 0.6em;
+}
+
+.problem-list li::before {
+  content: counter(problem) ".";
+  margin-right: 0.5rem;
+}
+
+.problem-list li strong {
+  flex: none;
+  white-space: nowrap;
+}
+
+/* the example takes the remaining width and wraps inside it */
+.problem-list .example {
+  flex: 1;
+  min-width: 0;
+  text-align: right;
+  font-size: 0.8em;
+  line-height: 1.3;
+}
+
+/* the cleaning-robot example from "Five problems", under a problem's heading */
+.lead-example {
+  margin-top: -0.5rem;
+  font-size: 1.28rem;
+}
+
+/* slides link, right after the cover */
+.slides-qr {
+  width: max-content;
+  margin: 1rem auto 0;
+  padding: 0.75rem;
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.slides-qr canvas {
+  display: block;
+}
+
+.slides-url {
+  margin-top: 1rem;
+  font-family: 'PT Mono', ui-monospace, monospace;
+  color: var(--ink-soft);
+}
+
+/* closing slide: who I am, where to find me */
+.thanks-grid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4rem;
+  align-items: center;
+  height: 100%;
+}
+
+.slidev-layout h1.thanks-name {
+  font-size: 4.5rem;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  margin-bottom: 0.75rem;
+}
+
+.slidev-layout p.thanks-role {
+  font-size: 1.4rem;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.thanks-links {
+  list-style: none;
+  padding: 0;
+  margin: 3rem 0 0 !important;
+  border-top: 1px solid var(--rule);
+}
+
+.thanks-links li {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.2rem;
+}
+
+.thanks-links svg {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex: none;
+  color: var(--ink-soft);
+}
+
+.thanks-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.thanks-photo {
+  width: 12rem;
+  height: 12rem;
+  border-radius: 9999px;
+  object-fit: cover;
+}
+
+.thanks-qr {
+  padding: 0.4rem;
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+
+.thanks-qr canvas {
+  display: block;
+}
+
+.slidev-layout p.thanks-qr-label {
+  margin: -0.9rem 0 0;
+  font-family: 'PT Mono', ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+/* a part of the treaty next to its bullets: the PDF cut out on the right */
+.treaty {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 2rem;
+  height: 100%;
+}
+
+.treaty-points > ul > li {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.3;
+  list-style: none;
+  margin-left: -1.1rem;
+}
+
+.treaty-points ul ul li {
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-top: 0.45rem;
+}
+
+.treaty-points .surprise {
+  font-family: 'Caveat', cursive;
+  font-weight: 600;
+  font-size: 1.35rem;
+  color: #E0457B;
+}
+
+.cutout {
+  align-self: start;
+  max-height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.08);
+  background: white;
+}
+
+.cutout img {
+  display: block;
+  width: 100%;
+}
+
+.cutout-label {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  margin-top: 0.75rem;
+}
+
+.pipeline p {
+  font-size: 1.35rem;
+  margin: 0.5rem 0;
+}
