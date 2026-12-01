@@ -60,8 +60,8 @@ At the end, you should have an understanding
 
 <v-clicks>
 
-- Race, Escape, slow takeover
-- Race, takeover of OAI / USG / Ant, psych takeover
+- Someone races, the AIs escape, hide, and then takeover slowly
+- A frontier lab races, and gets taken over, and in turn takes over the US government through persuasion and gradual disempowerment
 - Something like _"I did this without your knowledge"_
 
 </v-clicks>
@@ -79,12 +79,15 @@ layout: statement
 ---
 
 # 4. What MIRI proposes
-
-## 5. Why it's needed
+And why they do
 
 <div class="pipeline">
 
-took a look at the pipeline and were like:
+<v-clicks>
+
+I think they took a look at the pipeline and were like:
+
+</v-clicks>
 
 <v-clicks>
 
@@ -129,7 +132,7 @@ took a look at the pipeline and were like:
   - Executive Council: initially just the US and China, deciding by consensus
   - each of them has a veto over the CTB
   - CTB divisions: chip tracking, chip use verification, research controls, information consolidation, …
-  - <span class="surprise">no vote of all members: two states run it</span>
+  <!-- - <span class="surprise">no vote of all members: two states run it</span> -->
 
   </v-clicks>
 
@@ -152,7 +155,7 @@ took a look at the pipeline and were like:
   - every CCC in a facility declared to the CTB, within 12 h of an international airport
   - within 120 days: locate, inventory, consolidate
   - each transfer announced 14 days ahead; broken chips count as working until their destruction is certified
-  - <span class="surprise">only chips we know of can be checked</span>
+  <!-- - <span class="surprise">only chips we know of can be checked</span> -->
 
   </v-clicks>
 
@@ -175,7 +178,7 @@ took a look at the pipeline and were like:
   - each Party's own intelligence (National Technical Means); no hiding from it
   - whistleblowers: NDAs void, asylum for them and their families
   - governments may buy chips outright (storage and compensation programs, Appendix D)
-  - <span class="surprise">the CTB gives the US and China everything, unfiltered</span>
+  <!-- - <span class="surprise">the CTB gives the US and China everything, unfiltered</span> -->
 
   </v-clicks>
 
@@ -197,7 +200,7 @@ took a look at the pipeline and were like:
   - banned: training above 10²⁴ FLOP (Strict Threshold)
   - 10²² – 10²⁴ FLOP: reported beforehand with all code and data, approved in writing by US and Chinese inspectors on site
   - only techniques on the CTB's AI Technique Whitelist
-  - <span class="surprise">10²⁴ is below models out today (DeepSeek-R1: ~4 × 10²⁴)</span>
+  <!-- - <span class="surprise">10²⁴ is below models out today (DeepSeek-R1: ~4 × 10²⁴)</span> -->
 
   </v-clicks>
 
@@ -219,7 +222,7 @@ took a look at the pipeline and were like:
   - restricted: better training methods, distributed training outside the monitoring, chip fabrication, better AI chips
   - application-specific AI (medicine, materials, climate) is permitted and encouraged
   - controlled or prohibited; no funding, teaching or publishing of prohibited research
-  - <span class="surprise">bans ideas, not just hardware: else algorithms make the thresholds worthless</span>
+  <!-- - <span class="surprise">bans ideas, not just hardware: else algorithms make the thresholds worthless</span> -->
 
   </v-clicks>
 
@@ -241,7 +244,7 @@ took a look at the pipeline and were like:
   - every new AI chip tracked from fabrication (logic, HBM, packaging) until it is in a CCC
   - fabs that cannot be monitored halt production
   - chips between Parties: presumed approved; chipmaking equipment: Executive Council consensus; to non-Parties: presumed denied
-  - <span class="surprise">feasible because the supply chain is so narrow</span>
+  <!-- - <span class="surprise">feasible because the supply chain is so narrow</span> -->
 
   </v-clicks>
 
@@ -264,7 +267,7 @@ took a look at the pipeline and were like:
   - declared workloads, re-run to check them
   - limits on bandwidth, FLOP/s and precision to tell inference from training
   - can't be verified: chips powered off
-  - <span class="surprise">remote deactivation: the Executive Council can switch chips off</span>
+  <!-- - <span class="surprise">remote deactivation: the Executive Council can switch chips off</span> -->
 
   </v-clicks>
 
@@ -286,7 +289,7 @@ took a look at the pipeline and were like:
   - each Party: a domestic agency that knows its researchers, penalizes restricted research, takes reports of accidental discoveries
   - interviews of researchers by the US and China
   - tracking where former researchers work; embedded auditors in high-risk organizations
-  - <span class="surprise">only ~5,000 researchers at top AI companies: few enough to know</span>
+  <!-- - <span class="surprise">only ~5,000 researchers at top AI companies: few enough to know</span> -->
 
   </v-clicks>
 
@@ -308,7 +311,7 @@ took a look at the pipeline and were like:
   - a Concerned Party notifies; acknowledgement within 36 hours, clarification within 5 days
   - not resolved: the Executive Council adjudicates, may call a challenge inspection
   - outcomes: more monitoring, giving up hardware, sanctions, Protective Actions
-  - <span class="surprise">misusing Protective Actions is a dispute too</span>
+  <!-- - <span class="surprise">misusing Protective Actions is a dispute too</span> -->
 
   </v-clicks>
 
@@ -331,7 +334,7 @@ took a look at the pipeline and were like:
   - last resort, after sanctions, asset restrictions, visa bans, the UN Security Council
   - cyber sabotage, seizing chip clusters, military action against AI hardware
   - never for territory, regime change or resources
-  - <span class="surprise">applies to non-Parties too, and to those who withdrew</span>
+  <!-- - <span class="surprise">applies to non-Parties too, and to those who withdrew</span> -->
 
   </v-clicks>
 
