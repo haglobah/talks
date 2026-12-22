@@ -12,5 +12,19 @@
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
     "vue": "^3.4.38"
+  },
+  "overrides": {
+    "htmlparser2": "^12.0.0",
+    "katex": "^0.18.2",
+    "monaco-editor": {
+      "dompurify": "^3.5.1"
+    },
+    "pptxgenjs": {
+      "image-size": "^2.0.4"
+    },
+    "parse5": "^8.1.1",
+    "@vue/language-core": {
+      "minimatch": "^11.0.8"
+    }
   }
 }

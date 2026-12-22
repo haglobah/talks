@@ -8,3 +8,7 @@ allowBuilds:
 # permanently shows the goto autocomplete list ("undefined" per slide).
 overrides:
   fuse.js: 7.2.0
+  htmlparser2: ^12.0.0
+  katex: ^0.18.2
+  monaco-editor>dompurify: ^3.5.1
+  pptxgenjs>image-size: ^2.0.4
